@@ -1,6 +1,6 @@
 # Kafka Idempotence and Transactions
 
-In kafkaesque we have semantics ,we have semantics **at least one** ,when we send msg to producer it will send the ack ,if ack got lost then producer keep retry to send that msg .In this case we use idempotence on broker.  
+In kafka we have semantics ,we have semantics **at least one** ,when we send message to producer it will send the ack ,if acknowledgement got lost then producer keep retry to send that message .In this case we use idempotence on broker.  
 <img width="1256" height="506" alt="Screenshot 2025-09-20 at 10 58 57 AM" src="https://github.com/user-attachments/assets/2edb4f8c-fe6d-4b00-b7ee-e7d0d39368a4" />
 
 
